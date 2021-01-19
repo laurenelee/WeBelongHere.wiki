@@ -7,8 +7,8 @@ The following people have admin rights in the Discord. They are the people to ta
 * more to come!
 
 ## Policies
-* You are expected to adhere to the [Code of Conduct](https://github.com/laurenelee/WeBelongHere/wiki).
-* You can invite new people to the Slack! You don't need to ask permission, but please consider whether the person will adhere to the Code of Conduct before inviting them.
+* You are expected to adhere to the [Code of Conduct](https://github.com/laurenelee/WeBelongHere/wiki/We-Belong-Here-Community-Discord-Code-of-Conduct).
+* You can invite new people to the Slack! You don't need to ask permission, but please consider whether the person will adhere to the [Code of Conduct](https://github.com/laurenelee/WeBelongHere/wiki/We-Belong-Here-Community-Discord-Code-of-Conduct) before inviting them.
 * Please set an avatar image! It doesn't need to be a photo of you.
 
 ## Code of Conduct
