@@ -1,6 +1,6 @@
 # Welcome to the WeBelongHere wiki!
 
-* You can find the Discord Server's [Code of Content](https://github.com/laurenelee/WeBelongHere/wiki/We-Belong-Here-Community-Discord-Code-of-Conduct) here.
+* You can find the Discord Server's [Code of Content](https://github.com/laurenelee/WeBelongHere/wiki/We-Belong-Here-Community-Discord-Code-of-Conduct) if interested in joining the [Discord community](https://discord.gg/y8cp5FSyVX). 
 
 * Subscribe to the podcast on [Apple Podcasts](https://podcasts.apple.com/us/podcast/we-belong-here-lessons-from-unconventional-paths-to-tech/id1455784370#episodeGuid=Buzzsprout-6495208)
 
